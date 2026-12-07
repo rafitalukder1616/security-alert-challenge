@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Security Alert Challenge</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f0f2f5;font-family:Arial,sans-serif;color:#1c1e21}
+.wrap{max-width:430px;margin:7vh auto;padding:18px}
+.card{background:#fff;border-radius:14px;box-shadow:0 5px 22px #00000014;overflow:hidden}
+header{background:#1877f2;color:white;text-align:center;padding:25px 18px}
+header .shield{font-size:34px}h1{font-size:23px;margin:8px 0 4px}header p{margin:0;font-size:13px;opacity:.95}
+.notice{margin:18px 18px 0;padding:10px 12px;border:1px solid #f0c36d;background:#fff8e6;border-radius:8px;color:#694b00;font-size:13px;line-height:1.45}
+main{padding:18px}h2{font-size:19px;margin:0 0 8px}.sub{font-size:14px;color:#606770;line-height:1.5;margin:0 0 18px}
+label{display:block;font-weight:600;font-size:13px;margin:13px 0 6px}
+input{width:100%;padding:13px;border:1px solid #ccd0d5;border-radius:8px;font-size:15px}
+button{width:100%;border:0;border-radius:8px;background:#1877f2;color:#fff;font-weight:700;font-size:16px;padding:13px;margin-top:18px;cursor:pointer}
+button:hover{background:#166fe5}
+.result{display:none;margin-top:16px;padding:14px;border-radius:9px;background:#e7f3ff;color:#164b83;line-height:1.5;font-size:14px}
+footer{text-align:center;color:#65676b;font-size:12px;padding:0 18px 18px}
+</style>
+</head>
+<body>
+<div class="wrap">
+ <section class="card">
+  <header>
+   <div class="shield">🛡️</div>
+   <h1>Security Alert Challenge</h1>
+   <p>Cyber Safety Learning Activity</p>
+  </header>
+  <div class="notice"><strong>Challenge notice:</strong> এটি একটি নিরাপত্তা-সচেতনতা অনুশীলন। এখানে কোনো আসল অ্যাকাউন্টের পাসওয়ার্ড বা OTP লিখবে না।</div>
+  <main>
+   <h2>নিরাপত্তা যাচাই</h2>
+   <p class="sub">নিচের ঘরগুলোতে শুধু পরীক্ষার জন্য বানানো কাল্পনিক তথ্য ব্যবহার করো। কোনো তথ্য কোথাও পাঠানো বা সংরক্ষণ করা হয় না।</p>
+   <form id="challenge">
+    <label for="username">Username</label>
+    <input id="username" autocomplete="off" placeholder="পরীক্ষার নাম" required>
+    <label for="password">Password</label>
+    <input id="password" type="password" autocomplete="off" placeholder="কাল্পনিক পাসওয়ার্ড" required>
+    <label for="otp">OTP</label>
+    <input id="otp" inputmode="numeric" autocomplete="off" placeholder="কাল্পনিক কোড" required>
+    <button type="submit">Submit Challenge</button>
+   </form>
+   <div class="result" id="result" role="status"><strong>Challenge complete!</strong><br>মনে রেখো: কোনো ওয়েবসাইটে পাসওয়ার্ড বা OTP দেওয়ার আগে ঠিকানা ও সাইটের সত্যতা যাচাই করো। এই ডেমো কোনো তথ্য সংরক্ষণ বা পাঠায়নি।</div>
+  </main>
+  <footer>শুধু শেখা ও সচেতনতার জন্য তৈরি নিরাপদ ডেমো</footer>
+ </section>
+</div>
+<script>
+document.getElementById('challenge').addEventListener('submit',function(e){
+ e.preventDefault();
+ document.getElementById('result').style.display='block';
+ document.getElementById('password').value='';
+ document.getElementById('otp').value='';
+});
+</script>
+</body>
+</html>
